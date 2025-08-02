@@ -1,0 +1,25 @@
+ 
+#calculator {
+    border:1px solid black;
+    border-radius:5px;
+    width:200px;
+    justify-content:center;
+
+    
+}
+#display {
+    margin:10px;
+    width:87%;
+        
+}
+.button-con {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+.button {
+    width:45px;
+    height:45px;
+    margin:5px;
+    color:green;
+}
